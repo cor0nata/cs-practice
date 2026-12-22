@@ -54,7 +54,6 @@ python src/analysis.py
 
 Дашборд опубликован в Yandex DataLens.
 Публичная ссылка: https://datalens.yandex/j2toq12yigpi1?_share_link=public
-Инструкция по сборке: `dashboard/DATALENS_GUIDE.md`.
 Скриншот: `dashboard/dashboard.png`.
 
 ## Ограничения
