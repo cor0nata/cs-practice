@@ -1,4 +1,4 @@
-"""Расчёты, NumPy-анализ и графики для проекта Sales Analysis."""
+
 from collections import defaultdict
 from pathlib import Path
 import sys
@@ -38,12 +38,12 @@ def compare_top_cities(rows):
     return top_cities
 
 def average_revenue_per_item(rows):
-    """Производный показатель: общая выручка / общее количество единиц."""
+    
     quantity = sum(row["quantity"] for row in rows)
     return total_sales(rows) / quantity if quantity else 0.0
 
 def average_order_value(rows):
-    """Средняя сумма заказа; один заказ может содержать несколько строк товаров."""
+    
     orders = defaultdict(float)
     for row in rows:
         if row["order_id"]:
