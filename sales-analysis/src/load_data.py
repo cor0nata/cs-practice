@@ -1,4 +1,4 @@
-﻿"""Чтение CSV без pandas."""
+
 import csv
 from pathlib import Path
 from datetime import datetime
@@ -7,7 +7,6 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = PROJECT_ROOT / "data" / "source.csv"
 
 def parse_date(value):
-    """Понимает распространённые форматы дат Sample Superstore."""
     value = value.strip()
     for date_format in ("%m/%d/%Y", "%d/%m/%Y", "%Y-%m-%d", "%m-%d-%Y"):
         try:
@@ -17,7 +16,7 @@ def parse_date(value):
     raise ValueError(f"Неизвестный формат даты: {value!r}")
 
 def load_data(path=CSV_PATH):
-    """Возвращает список словарей, где каждая запись — строка CSV."""
+    
     path = Path(path)
     if not path.exists():
         raise FileNotFoundError(
